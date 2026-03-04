@@ -82,33 +82,132 @@ select	id_fabricante
 from producto;
 
 -- pdf 1 / ej 12
-select id_fabricante as aparicionesReales, 
+select distinct id_fabricante
+from producto;
 
 -- pdf 1 / ej 13
+select nombre
+from producto
+where id_fabricante = 2;
 
 
 -- pdf 1 / ej 14
+select nombre
+from producto
+where precio <= 120;
 
 
 -- pdf 1 / ej 15
+select nombre
+from producto
+where precio >= 400;
 
 
 -- pdf 1 / ej 16
+select nombre 
+from producto
+where precio != 400 and precio < 400; 
 
 
 -- pdf 1 / ej 17
+select nombre
+from producto
+where precio >=80 and precio <= 400;
 
+select nombre
+from producto
+where precio between 80 and 400; 
 
 -- pdf 1 / ej 18
+select nombre 
+from producto
+where precio >= 60 and precio <= 200;
 
+select nombre 
+from producto
+where precio between 60 and 200; 
 
 -- pdf 1 / ej 19
-
+select nombre
+from producto 
+where precio > 200 and id_fabricante = 6; 
 
 -- pdf 1 / ej 20
-
+select nombre 
+from producto
+where id_fabricante = 1 or id_fabricante = 3 or id_fabricante = 5;
 
 -- pdf 1 / ej 21
-
+select nombre 
+from producto 
+where id_fabricante in ('1','3','5');
 
 -- pdf 1 / ej 22
+select nombre, precio * 100 as cent
+from producto;
+
+-- pdf 1 / ej 23
+select nombre, truncate (precio * 0.21, 2 ) as ConIVA, precio
+from producto;
+
+-- pdf 1 / ej 24
+select nombre
+from fabricante
+where nombre  like 'S%';
+
+-- pdf 1 / ej 25
+select nombre
+from fabricante
+where nombre like '%e';
+
+-- pdf 1 / ej 26
+select nombre
+from fabricante
+where nombre like '%w%';
+
+-- pdf 1 / ej 27
+select nombre
+from fabricante
+where nombre like '____';
+
+-- pdf 1 / ej 28
+select nombre
+from producto
+where nombre like '%Portátil%';
+
+-- pdf 1 / ej 29
+select nombre 
+from producto
+where nombre like '%Monitor%' and precio <215;
+
+-- pdf 1 / ej 30
+select nombre
+from producto 
+where id_fabricante is null; 
+
+-- pdf 1 / ej 31
+select nombre
+from fabricante
+order by nombre; 
+
+-- pdf 1 / ej 32
+
+
+-- pdf 1 / ej 33
+
+
+-- pdf 1 / ej 34
+
+
+-- pdf 1 / ej 35
+
+
+-- pdf 1 / ej 36
+
+
+-- pdf 1 / ej 37
+
+
+-- pdf 1 / ej 38
+
+
